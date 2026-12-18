@@ -15,6 +15,6 @@ This project bypasses high-level probabilistic programming frameworks (like PyMC
 Requires Python with `numpy` and `matplotlib`.
 
 ```bash
-git clone [https://github.com/meeksha/vanilla-mcmc.git](https://github.com/meeksha/vanilla-mcmc.git)
-cd vanilla-mcmc
+git clone [https://github.com/meeksha/vanilla-mcmc.git](https://github.com/meeksha/mcmc.git)
+cd mncmc
 python mcmc.py
